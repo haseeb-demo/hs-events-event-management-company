@@ -1,0 +1,9 @@
+# /HS Events (Event Management Company)/
+
+Canonical Origin: https://haseeb-demo.github.io/hs-events-event-management-company
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/hs-events-event-management-company/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/hs-events-event-management-company/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/hs-events-event-management-company/robots.txt): Crawler rules and permissions.
